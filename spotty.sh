@@ -241,7 +241,7 @@ list_devices() {
 
   jq -r '
     .devices[]
-    | "\(if .is_active then \"* ACTIVE\" else \"        \" end) | \(.name) | \(.type) | id: \(.id)"
+    | "\(if .is_active then "* ACTIVE" else "        " end) | \(.name) | \(.type) | id: \(.id)"
   ' <<<"$response"
 }
 
